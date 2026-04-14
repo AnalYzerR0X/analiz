@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Analiz Arena</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #fff;
+}
+
+header {
+  background: #020617;
+  padding: 20px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  border-bottom: 2px solid #22c55e;
+}
+
+.container {
+  padding: 20px;
+}
+
+.card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.match {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.pick {
+  color: #22c55e;
+  font-weight: bold;
+}
+
+.risk {
+  color: #facc15;
+}
+
+.high {
+  color: #ef4444;
+}
+
+button {
+  background: #22c55e;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  color: #000;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #16a34a;
+}
+</style>
+</head>
+
+<body>
+
+<header>⚽ ANALİZ ARENA</header>
+
+<div class="container">
+
+  <div class="card">
+    <div class="match">
+      <span>Galatasaray vs Fenerbahçe</span>
+      <span class="pick">MS 1</span>
+    </div>
+    <div>Oran: 1.85</div>
+    <div class="risk">Risk: Orta</div>
+  </div>
+
+  <div class="card">
+    <div class="match">
+      <span>Real Madrid vs Barcelona</span>
+      <span class="pick">2.5 ÜST</span>
+    </div>
+    <div>Oran: 1.70</div>
+    <div class="risk">Risk: Düşük</div>
+  </div>
+
+  <div class="card">
+    <div class="match">
+      <span>Liverpool vs Chelsea</span>
+      <span class="pick">KG VAR</span>
+    </div>
+    <div>Oran: 1.65</div>
+    <div class="high">Risk: Yüksek</div>
+  </div>
+
+  <button onclick="alert('Yakında premium analizler eklenecek!')">
+    PREMIUM ANALİZLER
+  </button>
+
+</div>
+
+</body>
+</html>
